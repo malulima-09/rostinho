@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100dvh;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.personagem {
+    width: 300px;
+    height: 300px;
+    background-color: pink;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.personagem:after {
+    position: absolute;
+    content: '🐥';
+    width: 40px;
+    height: 60px;
+    background-color: palevioletred;
+    top: 100px;
+    left: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.personagem:before {
+    position: absolute;
+    content: '🐥';
+    width: 40px;
+    height: 60px;
+    background-color: palevioletred;
+    top: 100px;
+    left: 210px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    z-index: 300;
+}
+
+.boca {
+    background-color: rgb(202, 115, 202);
+    width: 150px;
+    height: 80px;
+    position: absolute;
+    bottom: 50px;
+    border-radius: 50%;
+}
+
+.boca::after {
+    position: absolute;
+    content: '';
+    width: 150px;
+    height: 80px;
+    background-color: pink;
+    border-radius: 50%;
+    bottom: 20px;
+
+}
+
+.imagem {
+    transform: rotate3d(0, 1, 0, 60deg);
+}
